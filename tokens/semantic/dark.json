@@ -1,0 +1,23 @@
+{
+  "text": {
+    "primary":   { "$value": "{color.neutral.50}", "$type": "color" },
+    "secondary": { "$value": "{color.neutral.400}", "$type": "color" },
+    "onBrand":   { "$value": "{color.neutral.950}", "$type": "color", "$description": "Text on brand.primary" }
+  },
+  "surface": {
+    "default": { "$value": "{color.neutral.950}", "$type": "color" },
+    "raised":  { "$value": "{color.neutral.900}", "$type": "color" },
+    "sunken":  { "$value": "{color.neutral.800}", "$type": "color" }
+  },
+  "brand": {
+    "primary": { "$value": "{color.green.500}", "$type": "color" }
+  },
+  "border": {
+    "subtle": { "$value": "{color.neutral.800}", "$type": "color" }
+  },
+  "state": {
+    "agent": { "working": { "$value": "{color.blue.400}", "$type": "color" } },
+    "success": { "$value": "{color.green.500}", "$type": "color" },
+    "error":   { "$value": "{color.red.400}", "$type": "color" }
+  }
+}

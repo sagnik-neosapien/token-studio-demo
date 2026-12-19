@@ -1,0 +1,21 @@
+{
+  "button": {
+    "primary": {
+      "bg":   { "$value": "{brand.primary}", "$type": "color" },
+      "text": { "$value": "{text.onBrand}", "$type": "color" }
+    }
+  },
+  "card": {
+    "bg":      { "$value": "{surface.raised}", "$type": "color" },
+    "border":  { "$value": "{border.subtle}", "$type": "color" },
+    "radius":  { "$value": "{radius.3}", "$type": "borderRadius" },
+    "padding": { "$value": "{space.4}", "$type": "spacing" }
+  },
+  "chip": {
+    "bg":   { "$value": "{surface.sunken}", "$type": "color" },
+    "text": { "$value": "{text.primary}", "$type": "color" }
+  },
+  "nav": {
+    "width": { "$value": "{space.12} * 5", "$type": "sizing", "$description": "Side nav width on desktop and web" }
+  }
+}

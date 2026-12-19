@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mode-light",
+    "name": "light",
+    "group": "mode",
+    "selectedTokenSets": {
+      "primitives": "enabled",
+      "semantic/light": "enabled",
+      "component": "enabled"
+    },
+    "$figmaStyleReferences": {}
+  },
+  {
+    "id": "mode-dark",
+    "name": "dark",
+    "group": "mode",
+    "selectedTokenSets": {
+      "primitives": "enabled",
+      "semantic/dark": "enabled",
+      "component": "enabled"
+    },
+    "$figmaStyleReferences": {}
+  }
+]

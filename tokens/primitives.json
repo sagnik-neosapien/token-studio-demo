@@ -1,0 +1,88 @@
+{
+  "color": {
+    "green": {
+      "50":  { "$value": "#E6FFF6", "$type": "color" },
+      "100": { "$value": "#B3FFE4", "$type": "color" },
+      "200": { "$value": "#80FFD2", "$type": "color" },
+      "300": { "$value": "#4DFBC0", "$type": "color" },
+      "400": { "$value": "#26F6B0", "$type": "color" },
+      "500": { "$value": "#00F1A0", "$type": "color", "$description": "Neo brand mint" },
+      "600": { "$value": "#00A86B", "$type": "color" },
+      "700": { "$value": "#007F51", "$type": "color" },
+      "800": { "$value": "#005A3A", "$type": "color" },
+      "900": { "$value": "#003624", "$type": "color" }
+    },
+    "neutral": {
+      "0":   { "$value": "#FFFFFF", "$type": "color" },
+      "50":  { "$value": "#F7F7F5", "$type": "color" },
+      "100": { "$value": "#EDEDEA", "$type": "color" },
+      "200": { "$value": "#DCDCD7", "$type": "color" },
+      "300": { "$value": "#C2C2BC", "$type": "color" },
+      "400": { "$value": "#9A9A94", "$type": "color" },
+      "500": { "$value": "#76766F", "$type": "color" },
+      "600": { "$value": "#585853", "$type": "color" },
+      "700": { "$value": "#3D3D39", "$type": "color" },
+      "800": { "$value": "#262624", "$type": "color" },
+      "900": { "$value": "#171716", "$type": "color" },
+      "950": { "$value": "#0A0A0A", "$type": "color" }
+    },
+    "blue": {
+      "400": { "$value": "#4DA3FF", "$type": "color", "$description": "Agent working" },
+      "600": { "$value": "#1F6FD1", "$type": "color" }
+    },
+    "red": {
+      "400": { "$value": "#FF6B6B", "$type": "color" },
+      "600": { "$value": "#D63A3A", "$type": "color" }
+    }
+  },
+  "space": {
+    "base": { "$value": "4", "$type": "spacing", "$description": "4px grid. Every other step is a multiple of this." },
+    "1":  { "$value": "{space.base}", "$type": "spacing" },
+    "2":  { "$value": "{space.base} * 2", "$type": "spacing" },
+    "3":  { "$value": "{space.base} * 3", "$type": "spacing" },
+    "4":  { "$value": "{space.base} * 4", "$type": "spacing" },
+    "5":  { "$value": "{space.base} * 5", "$type": "spacing" },
+    "6":  { "$value": "{space.base} * 6", "$type": "spacing" },
+    "8":  { "$value": "{space.base} * 8", "$type": "spacing" },
+    "10": { "$value": "{space.base} * 10", "$type": "spacing" },
+    "12": { "$value": "{space.base} * 12", "$type": "spacing" }
+  },
+  "radius": {
+    "1": { "$value": "4", "$type": "borderRadius" },
+    "2": { "$value": "8", "$type": "borderRadius" },
+    "3": { "$value": "12", "$type": "borderRadius" },
+    "4": { "$value": "20", "$type": "borderRadius" },
+    "full": { "$value": "999", "$type": "borderRadius", "$description": "Pills and round buttons" }
+  },
+  "font": {
+    "family": {
+      "base": { "$value": "Work Sans", "$type": "fontFamilies", "$description": "Falls back to the platform system font" }
+    },
+    "weight": {
+      "regular":  { "$value": "Regular", "$type": "fontWeights" },
+      "medium":   { "$value": "Medium", "$type": "fontWeights" },
+      "semibold": { "$value": "SemiBold", "$type": "fontWeights" }
+    },
+    "size": {
+      "xs": { "$value": "12", "$type": "fontSizes" },
+      "sm": { "$value": "14", "$type": "fontSizes" },
+      "md": { "$value": "16", "$type": "fontSizes" },
+      "lg": { "$value": "20", "$type": "fontSizes" },
+      "xl": { "$value": "28", "$type": "fontSizes" }
+    },
+    "lineHeight": {
+      "tight":  { "$value": "120%", "$type": "lineHeights" },
+      "normal": { "$value": "140%", "$type": "lineHeights" }
+    }
+  },
+  "typography": {
+    "display": { "$type": "typography", "$value": { "fontFamily": "{font.family.base}", "fontWeight": "{font.weight.semibold}", "fontSize": "{font.size.xl}", "lineHeight": "{font.lineHeight.tight}" } },
+    "title":   { "$type": "typography", "$value": { "fontFamily": "{font.family.base}", "fontWeight": "{font.weight.semibold}", "fontSize": "{font.size.lg}", "lineHeight": "{font.lineHeight.tight}" } },
+    "body":    { "$type": "typography", "$value": { "fontFamily": "{font.family.base}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.md}", "lineHeight": "{font.lineHeight.normal}" } },
+    "label":   { "$type": "typography", "$value": { "fontFamily": "{font.family.base}", "fontWeight": "{font.weight.medium}", "fontSize": "{font.size.sm}", "lineHeight": "{font.lineHeight.normal}" } },
+    "caption": { "$type": "typography", "$value": { "fontFamily": "{font.family.base}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.xs}", "lineHeight": "{font.lineHeight.normal}" } }
+  },
+  "shadow": {
+    "raised": { "$type": "boxShadow", "$value": { "x": "0", "y": "4", "blur": "16", "spread": "0", "color": "#0A0A0A1F", "type": "dropShadow" } }
+  }
+}

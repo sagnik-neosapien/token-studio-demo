@@ -1,0 +1,29 @@
+name: neo_tokens_demo
+description: "Tokens Studio demo: every colour, space, radius and text style comes from generated tokens."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Work Sans
+      fonts:
+        - asset: assets/fonts/WorkSans-400.ttf
+          weight: 400
+        - asset: assets/fonts/WorkSans-500.ttf
+          weight: 500
+        - asset: assets/fonts/WorkSans-600.ttf
+          weight: 600

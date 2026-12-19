@@ -1,0 +1,3 @@
+tags:
+  golden:
+    description: Screen goldens in light and dark. Regenerate with `flutter test --update-goldens`.

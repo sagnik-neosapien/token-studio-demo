@@ -1,0 +1,105 @@
+/* GENERATED FILE. Do not edit. Source: tokens/ (run `npm run tokens`) */
+
+:root {
+  --color-green-50: #e6fff6;
+  --color-green-100: #b3ffe4;
+  --color-green-200: #80ffd2;
+  --color-green-300: #4dfbc0;
+  --color-green-400: #26f6b0;
+  --color-green-500: #00f1a0; /** Neo brand mint */
+  --color-green-600: #00a86b;
+  --color-green-700: #007f51;
+  --color-green-800: #005a3a;
+  --color-green-900: #003624;
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f7f7f5;
+  --color-neutral-100: #ededea;
+  --color-neutral-200: #dcdcd7;
+  --color-neutral-300: #c2c2bc;
+  --color-neutral-400: #9a9a94;
+  --color-neutral-500: #76766f;
+  --color-neutral-600: #585853;
+  --color-neutral-700: #3d3d39;
+  --color-neutral-800: #262624;
+  --color-neutral-900: #171716;
+  --color-neutral-950: #0a0a0a;
+  --color-blue-400: #4da3ff; /** Agent working */
+  --color-blue-600: #1f6fd1;
+  --color-red-400: #ff6b6b;
+  --color-red-600: #d63a3a;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-base: 4px; /** 4px grid. Every other step is a multiple of this. */
+  --radius-1: 4px;
+  --radius-2: 8px;
+  --radius-3: 12px;
+  --radius-4: 20px;
+  --radius-full: 999px; /** Pills and round buttons */
+  --font-family-base: 'Work Sans'; /** Falls back to the platform system font */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+  --font-line-height-tight: 1.2;
+  --font-line-height-normal: 1.4;
+  --typography-display: 600 28px/1.2 'Work Sans';
+  --typography-title: 600 20px/1.2 'Work Sans';
+  --typography-body: 400 16px/1.4 'Work Sans';
+  --typography-label: 500 14px/1.4 'Work Sans';
+  --typography-caption: 400 12px/1.4 'Work Sans';
+  --shadow-raised: 0 4px 16px 0 #0A0A0A1F;
+  --text-primary: #0a0a0a;
+  --text-secondary: #585853;
+  --text-on-brand: #0a0a0a; /** Text on brand.primary */
+  --surface-default: #f7f7f5;
+  --surface-raised: #ffffff;
+  --surface-sunken: #ededea;
+  --brand-primary: #00f1a0;
+  --border-subtle: #dcdcd7;
+  --state-agent-working: #4da3ff;
+  --state-success: #00a86b;
+  --state-error: #d63a3a;
+  --button-primary-bg: #00f1a0;
+  --button-primary-text: #0a0a0a;
+  --card-bg: #ffffff;
+  --card-border: #dcdcd7;
+  --card-radius: 12px;
+  --card-padding: 16px;
+  --chip-bg: #ededea;
+  --chip-text: #0a0a0a;
+  --nav-width: 240px; /** Side nav width on desktop and web */
+}
+
+[data-theme="dark"] {
+  --text-primary: #f7f7f5;
+  --text-secondary: #9a9a94;
+  --text-on-brand: #0a0a0a; /** Text on brand.primary */
+  --surface-default: #0a0a0a;
+  --surface-raised: #171716;
+  --surface-sunken: #262624;
+  --brand-primary: #00f1a0;
+  --border-subtle: #262624;
+  --state-agent-working: #4da3ff;
+  --state-success: #00f1a0;
+  --state-error: #ff6b6b;
+  --button-primary-bg: #00f1a0;
+  --button-primary-text: #0a0a0a;
+  --card-bg: #171716;
+  --card-border: #262624;
+  --card-radius: 12px;
+  --card-padding: 16px;
+  --chip-bg: #262624;
+  --chip-text: #f7f7f5;
+  --nav-width: 240px; /** Side nav width on desktop and web */
+}

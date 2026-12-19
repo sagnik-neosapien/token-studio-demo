@@ -1,0 +1,207 @@
+{
+  "space.1": {
+    "cssVar": "--space-1",
+    "light": "{space.base}",
+    "dark": "{space.base}"
+  },
+  "space.2": {
+    "cssVar": "--space-2",
+    "light": "{space.base} * 2",
+    "dark": "{space.base} * 2"
+  },
+  "space.3": {
+    "cssVar": "--space-3",
+    "light": "{space.base} * 3",
+    "dark": "{space.base} * 3"
+  },
+  "space.4": {
+    "cssVar": "--space-4",
+    "light": "{space.base} * 4",
+    "dark": "{space.base} * 4"
+  },
+  "space.5": {
+    "cssVar": "--space-5",
+    "light": "{space.base} * 5",
+    "dark": "{space.base} * 5"
+  },
+  "space.6": {
+    "cssVar": "--space-6",
+    "light": "{space.base} * 6",
+    "dark": "{space.base} * 6"
+  },
+  "space.8": {
+    "cssVar": "--space-8",
+    "light": "{space.base} * 8",
+    "dark": "{space.base} * 8"
+  },
+  "space.10": {
+    "cssVar": "--space-10",
+    "light": "{space.base} * 10",
+    "dark": "{space.base} * 10"
+  },
+  "space.12": {
+    "cssVar": "--space-12",
+    "light": "{space.base} * 12",
+    "dark": "{space.base} * 12"
+  },
+  "space.base": {
+    "cssVar": "--space-base",
+    "light": "4",
+    "dark": "4"
+  },
+  "radius.1": {
+    "cssVar": "--radius-1",
+    "light": "4",
+    "dark": "4"
+  },
+  "radius.2": {
+    "cssVar": "--radius-2",
+    "light": "8",
+    "dark": "8"
+  },
+  "radius.3": {
+    "cssVar": "--radius-3",
+    "light": "12",
+    "dark": "12"
+  },
+  "radius.4": {
+    "cssVar": "--radius-4",
+    "light": "20",
+    "dark": "20"
+  },
+  "radius.full": {
+    "cssVar": "--radius-full",
+    "light": "999",
+    "dark": "999"
+  },
+  "typography.display": {
+    "cssVar": "--typography-display",
+    "light": "{font.family.base} · {font.weight.semibold} · {font.size.xl} · {font.lineHeight.tight}",
+    "dark": "{font.family.base} · {font.weight.semibold} · {font.size.xl} · {font.lineHeight.tight}"
+  },
+  "typography.title": {
+    "cssVar": "--typography-title",
+    "light": "{font.family.base} · {font.weight.semibold} · {font.size.lg} · {font.lineHeight.tight}",
+    "dark": "{font.family.base} · {font.weight.semibold} · {font.size.lg} · {font.lineHeight.tight}"
+  },
+  "typography.body": {
+    "cssVar": "--typography-body",
+    "light": "{font.family.base} · {font.weight.regular} · {font.size.md} · {font.lineHeight.normal}",
+    "dark": "{font.family.base} · {font.weight.regular} · {font.size.md} · {font.lineHeight.normal}"
+  },
+  "typography.label": {
+    "cssVar": "--typography-label",
+    "light": "{font.family.base} · {font.weight.medium} · {font.size.sm} · {font.lineHeight.normal}",
+    "dark": "{font.family.base} · {font.weight.medium} · {font.size.sm} · {font.lineHeight.normal}"
+  },
+  "typography.caption": {
+    "cssVar": "--typography-caption",
+    "light": "{font.family.base} · {font.weight.regular} · {font.size.xs} · {font.lineHeight.normal}",
+    "dark": "{font.family.base} · {font.weight.regular} · {font.size.xs} · {font.lineHeight.normal}"
+  },
+  "shadow.raised": {
+    "cssVar": "--shadow-raised",
+    "light": "0 4 16 0 #0A0A0A1F",
+    "dark": "0 4 16 0 #0A0A0A1F"
+  },
+  "text.primary": {
+    "cssVar": "--text-primary",
+    "light": "{color.neutral.950}",
+    "dark": "{color.neutral.50}"
+  },
+  "text.secondary": {
+    "cssVar": "--text-secondary",
+    "light": "{color.neutral.600}",
+    "dark": "{color.neutral.400}"
+  },
+  "text.onBrand": {
+    "cssVar": "--text-on-brand",
+    "light": "{color.neutral.950}",
+    "dark": "{color.neutral.950}"
+  },
+  "surface.default": {
+    "cssVar": "--surface-default",
+    "light": "{color.neutral.50}",
+    "dark": "{color.neutral.950}"
+  },
+  "surface.raised": {
+    "cssVar": "--surface-raised",
+    "light": "{color.neutral.0}",
+    "dark": "{color.neutral.900}"
+  },
+  "surface.sunken": {
+    "cssVar": "--surface-sunken",
+    "light": "{color.neutral.100}",
+    "dark": "{color.neutral.800}"
+  },
+  "brand.primary": {
+    "cssVar": "--brand-primary",
+    "light": "{color.green.500}",
+    "dark": "{color.green.500}"
+  },
+  "border.subtle": {
+    "cssVar": "--border-subtle",
+    "light": "{color.neutral.200}",
+    "dark": "{color.neutral.800}"
+  },
+  "state.agent.working": {
+    "cssVar": "--state-agent-working",
+    "light": "{color.blue.400}",
+    "dark": "{color.blue.400}"
+  },
+  "state.success": {
+    "cssVar": "--state-success",
+    "light": "{color.green.600}",
+    "dark": "{color.green.500}"
+  },
+  "state.error": {
+    "cssVar": "--state-error",
+    "light": "{color.red.600}",
+    "dark": "{color.red.400}"
+  },
+  "button.primary.bg": {
+    "cssVar": "--button-primary-bg",
+    "light": "{brand.primary}",
+    "dark": "{brand.primary}"
+  },
+  "button.primary.text": {
+    "cssVar": "--button-primary-text",
+    "light": "{text.onBrand}",
+    "dark": "{text.onBrand}"
+  },
+  "card.bg": {
+    "cssVar": "--card-bg",
+    "light": "{surface.raised}",
+    "dark": "{surface.raised}"
+  },
+  "card.border": {
+    "cssVar": "--card-border",
+    "light": "{border.subtle}",
+    "dark": "{border.subtle}"
+  },
+  "card.radius": {
+    "cssVar": "--card-radius",
+    "light": "{radius.3}",
+    "dark": "{radius.3}"
+  },
+  "card.padding": {
+    "cssVar": "--card-padding",
+    "light": "{space.4}",
+    "dark": "{space.4}"
+  },
+  "chip.bg": {
+    "cssVar": "--chip-bg",
+    "light": "{surface.sunken}",
+    "dark": "{surface.sunken}"
+  },
+  "chip.text": {
+    "cssVar": "--chip-text",
+    "light": "{text.primary}",
+    "dark": "{text.primary}"
+  },
+  "nav.width": {
+    "cssVar": "--nav-width",
+    "light": "{space.12} * 5",
+    "dark": "{space.12} * 5"
+  }
+}
