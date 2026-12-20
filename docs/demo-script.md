@@ -5,7 +5,7 @@
 ## Before the meeting
 
 ```bash
-git clone <repo> neo-tokens-demo && cd neo-tokens-demo
+git clone https://github.com/sagnik-neosapien/token-studio-demo.git && cd token-studio-demo
 npm ci                      # Style Dictionary + sd-transforms
 (cd web && npm ci)          # React web app
 (cd app && flutter pub get) # Flutter app

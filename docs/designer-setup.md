@@ -11,9 +11,9 @@ These steps are done once, by hand, in Figma. Claude cannot run the Tokens Studi
 
 1. In Tokens Studio, go to **Settings → Sync providers → Add new → GitHub**.
 2. Fill in:
-   - **Name**: `neo-tokens-demo`
+   - **Name**: `token-studio-demo`
    - **Personal access token**: a fine-grained GitHub token with *Contents: read and write* on this repo only. Each designer uses their own token; it is stored in their Figma client, not in the file.
-   - **Repository**: `sagnik-neosapien/neo-tokens-demo` (or wherever the repo lives)
+   - **Repository**: `sagnik-neosapien/token-studio-demo`
    - **Branch**: `main`
    - **File path**: `tokens` (a folder, not a file, so Tokens Studio uses multi-file sync, which needs a Tokens Studio Pro licence)
    - **Base URL**: leave empty for github.com

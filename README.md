@@ -1,4 +1,4 @@
-# neo-tokens-demo
+# token-studio-demo
 
 One design token travels from Figma to every platform: Tokens Studio writes JSON to Git, Style Dictionary turns it into Dart and CSS, and the Flutter app and the web app both read the generated files. Change a token, run one command, and both apps update in light and dark.
 
